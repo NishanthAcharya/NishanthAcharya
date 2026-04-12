@@ -41,6 +41,12 @@
 
 ---
 
+## 🏅 Coding Profiles
+
+- 🟢 HackerRank: https://www.hackerrank.com/nishanthacharya2
+
+---
+
 ## 📫 Let's Connect
 
 <div align="center">
