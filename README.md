@@ -60,7 +60,7 @@
       </a>
     </td>
     <td align="center" width="100">
-      <a href="#">
+      <a href="https://www.linkedin.com/in/nishanth-p-309b6539b/">
         <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"/>
       </a>
     </td>
