@@ -3,7 +3,7 @@
 
 ---
 
-## 🚀 About Me
+##  About Me
 
 <table align="center">
   <tr>
@@ -22,7 +22,7 @@
 
 ---
 
-## 🛠 Technical Skills
+##  Technical Skills
 
 ### Programming Languages
 <p align="center">
@@ -41,17 +41,17 @@
 
 ---
 
-## 🏅 Coding Profiles
+##  Coding Profiles
 
 - 🟢 HackerRank: https://www.hackerrank.com/nishanthacharya2
 
 ---
 
-## 📫 Let's Connect
+##  Let's Connect
 
 <div align="center">
 
-### 🌐 Social Presence
+###  Social Presence
 <table>
   <tr>
     <td align="center" width="100">
@@ -72,7 +72,7 @@
   </tr>
 </table>
 
-### 📧 Reach Out!
+###  Reach Out!
 <p align="center">
   <i>Open to collaborations, internships, and innovative projects!</i>
 </p>
